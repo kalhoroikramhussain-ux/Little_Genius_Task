@@ -1,0 +1,88 @@
+Python Assigment
+        .. python task 1
+1-what is python list?
+. The array of js is commonly known as list in python.
+.like-as:when we are travelling through aroplane so we use one bag in which we put our clothes, shoes, cameras and so own thing that basicallly refors to python list 
+2- why do programmers use lists instead of creating many seperate variables?
+. Beacuse it is easer for developer to make one list and add differnet things and variables in it instead of making seperating seperate variable which causes the loss of time and causes the code to became to big
+3- write two real life examples where lists can be used?
+. At a bakkery the list can be used.
+. grocesseery items.
+
+                 python task -2
+1- Explain what it means for a list to be ordered.
+.  It means that in python the order starts from 0 not from 1
+like as
+ friuts = {"orange", "bananas", "apples"}
+print(fruits)
+ . orange, bananas,apples
+in order it comes as 
+print(fruits[0])
+  answer  will be (oranges.)
+
+2- Explain what it means for a list to be Mutable.
+. Mutuable means Changable
+. It means that  python offer that may be in future the developer may add something.
+friuts = {"orange", "bananas", "apples"}
+print(fruits)
+ . orange, bananas,apples
+friuts = {"orange", "bananas", "apples", "Mangoes"}
+in  mutable order it comes as 
+print(fruits)
+  answer  will be (oranges,bananas,apples,Mangoes.)
+3-Explain what it means for a list to be Duplicate Value.
+. Duplicate value means you can enter the same name for two or more then two times
+.likes as
+ friuts = {"orange", "bananas", "apples"}
+print(fruits)
+ . orange, bananas,apples
+in duplicate it comes as 
+friuts = {"orange", "bananas", "bananas", "apples"}
+print(fruits[3])
+  answer  will be (bananas.)
+
+
+     Task-3
+
+fruits = {"Apples", "Bananas", "Mango", "Oranges, "Grapes"}
+  which item is index 0
+       . Apple
+  which index is at index 3
+       . Oranges
+    what does index -1 represents
+       . Grapes
+ what is the difference between positive and negative indexing
+    . positive indexing means : {1,2,3,.......}   
+OR : positive indexing means :{"Apples", "Bananas", "Mango", "Oranges, "Grapes"} 
+    . Negative indexing means : {-1,-2,-3,.......}
+OR: Negative indexing means  : {"Grapes", "Oranges", "Mangoes", "Banana", "Apple"}    
+
+
+                       Task -4
+      Method : Purpose
+      append() : Add new element at list
+      insert() : Add element at index
+      remove() : Delete the first object
+      pop()    : remove the item by default last one
+      len()    : is used for counting 
+
+
+
+                    Task-5
+    colors = ["Red", "Blue"]
+    colors.append("Green")
+Append means add new element but offenly in last
+    colors.insert(1, "Yellow")
+Insert means add new element at first
+    colors.remove("Blue")
+Remove means the remove the orange color from there
+     print(colors) 
+Output= {"yellow", "Red", "Green"}
+
+
+              Task-6
+. Describe the scenario.
+• Mention what items would be stored in the list.
+• Explain why a list is the best choice. 
+    .for examples we buy our house groccey everymonth so, there we use all things like we write through alphabates we use number for distinpushing and most importantly at the top where we have to mention the grocery so, there we use date day month these includes words numbers and many things
+     . list is a best choice because without list we get rush on things and became unable to understand something clearly
